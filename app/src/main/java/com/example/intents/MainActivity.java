@@ -64,7 +64,7 @@ public class MainActivity extends AppCompatActivity {
                 fruits[2] = etFruit3.getText().toString();
 
                                    //from    // to
-                intent = new Intent(context,ActivitySecond.class);
+                intent = new Intent(context, SecondActivity.class);
 
                 /*
                 * add the data we want to use on ActivitySecond
