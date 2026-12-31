@@ -59,6 +59,7 @@ public class MainActivity extends AppCompatActivity {
                 name = etName.getText().toString();
                 phone = etPhone.getText().toString();
                 age = Float.parseFloat(etAge.getText().toString());
+                fruits = new String[3];
                 fruits[0] = etFruit1.getText().toString();
                 fruits[1] = etFruit2.getText().toString();
                 fruits[2] = etFruit3.getText().toString();
