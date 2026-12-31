@@ -19,6 +19,10 @@ public class SecondActivity extends AppCompatActivity {
     TextView tvName, tvPhone, tvAge, tvFruits;
     Button btnBack;
 
+    String name,phone;
+    float age;
+    String [] fruits;
+
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
@@ -32,9 +36,14 @@ public class SecondActivity extends AppCompatActivity {
 
         intent = getIntent();
 
-        tvName.setText(intent.getStringExtra("name"));
-        tvAge.setText(String.valueOf(intent.getFloatExtra("age",0)));
-        tvPhone.setText(intent.getStringExtra("phone"));
+        name = intent.getStringExtra("name");
+        phone = intent.getStringExtra("phone");
+        age = intent.getFloatExtra("age",0);
+        fruits = intent.getStringArrayExtra("fruits");
+
+        tvName.setText(name);
+        tvAge.setText(String.valueOf(age));
+        tvPhone.setText(phone);
 
 
         btnBack.setOnClickListener(new View.OnClickListener() {
